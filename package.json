@@ -1,0 +1,20 @@
+{
+  "name": "CS542-Databases-Project",
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "next dev"
+  },
+  "dependencies": {
+    "@babel/runtime": "^7.25.9",
+    "@types/react": "^18.3.12",
+    "next": "^14.2.14",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-router-dom": "^6.27.0",
+    "reactjs-popup": "^2.0.6",
+    "styled-components": "^6.1.13"
+  },
+  "devDependencies": {
+    "gh-pages": "^6.1.1"
+  }
+}

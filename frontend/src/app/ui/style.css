@@ -1,0 +1,383 @@
+@import url('https://fonts.googleapis.com/css2?family=Oxanium');
+#display-name-box::placeholder {color: black; opacity: 1;}
+.post { display: block; }
+#posttitle::placeholder {color: white; opacity: 1;}
+#ratingInput::placeholder { color: white; opacity: 0.25; }
+.infoBox { display: none; }
+#filter-container {display: none; }
+input, textarea {
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    appearance: none;
+    box-shadow: none;
+    box-sizing:border-box;
+}
+body {
+    background: linear-gradient(315deg, #993366, #4C1AC4);
+    background-attachment: fixed;
+    margin: 0;
+}
+img {
+    display: block;
+    margin: auto;
+}
+h1 {
+    font-family: "Oxanium", sans-serif;
+    color: white;
+    text-align: center;
+    font-size: 96px;
+    font-weight: 400;
+    margin-bottom: 20px;
+    align-self: center;
+}
+.accountInput {
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    margin-bottom: 20px;
+    margin-top: -20px;
+    width: 356px;
+    height: 60px;
+    border-radius: 4px;
+    padding-top: 30px;
+    padding-bottom: 0px;
+    background: #E6E0E9;
+    font-size: 20px;
+    color: #1D1B20;
+    text-indent: 10px;
+    font-family: sans-serif;
+}
+
+.fieldContainer {
+    display: block;
+    margin: auto;
+    width: 356px;
+}
+
+label {
+    color: #49454F;
+    display: block;
+    text-align: left;
+    position: relative;
+    top: 10px;
+    left: 13px;
+    font-family: sans-serif;
+}
+button:not(#profileButton,.searchResultButton, #submit-search, .topRibbonButton) {
+    display: block;
+    font-family: "Oxanium", sans-serif;
+    color: white;
+    border-radius: 100px;
+    border-width: 1px;
+    border-color: black;
+    background: #413399;
+    margin-left: auto;
+    margin-right: auto;
+    margin-bottom: 30px;
+    white-space: pre-wrap;
+    border-style: solid;
+    filter: drop-shadow(0px 4px rgba(0,0,0,0.25));
+}
+button:not(#profileButton).smallButton {
+    width: 232px;
+    height: 51px;
+    font-size: 16px
+}
+button:not(#profileButton).bigButton {
+    width: 498px;
+    height: 106px;
+    font-size: 24px;
+    background: #993366;
+}
+
+#TopRibbon {
+    width: 100%;
+    display: flex;
+    flex-wrap: nowrap;
+    background: #701D8D;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    height: 189px;
+    padding: 0;
+    margin: 0;
+    border-width: 0px 0px 1px;
+    border-color: black;
+    border-style: solid;
+    filter: drop-shadow(0px 4px rgba(0,0,0,0.25));
+}
+.topRibbonButton {
+    background: #993366;
+    width: 100px;
+    height: 100px;
+    border: 1px black solid;
+    border-radius: 25px;
+    filter: drop-shadow(0px 4px rgba(0,0,0,0.25));
+    margin-left: 30px;
+}
+#site-search {
+    width: 240px;
+    height: 56px;
+    font-family: Oxanium, sans-serif;
+    font-size: 16px;
+    background: none;
+    border: none;
+}
+#site-search-container {
+    background: #993366;
+    width: 360px;
+    height: 56px;
+    max-height: 56px;
+    max-width: 360px;
+    display: inline-grid;
+    place-self: center;
+    grid-template-columns: 60px 240px 60px;
+    grid-template-rows: 56px;
+    border: 1px black solid;
+    filter: drop-shadow(0px 4px rgba(0,0,0,0.25));
+    border-radius: 28px;
+    margin-right: 30px;
+}
+#filter-container {
+    background: #993366;
+    border-bottom: 1px black solid;
+    border-left: 1px black solid;
+    border-right: 1px black solid;
+    padding-top: 20px;
+    width: 360px;
+    height: 60px;
+    position: absolute;
+    top: 25px;
+    left: -1px;
+    grid-template-columns: 140px 140px 80px;
+    grid-template-rows: 20px 30px;
+    justify-items: center;
+    align-items: center;
+    justify-content: center;
+}
+.filter-objects {
+    color: black;
+    background: white;
+    border: none;
+    height: 25px;
+    font-family: Oxanium, sans-serif;
+}
+.filter-labels {
+    color: rgb(0, 0, 0, 0.5);
+    font-size: 14px;
+    font-family: Oxanium, sans-serif;
+    text-align: center;
+    left: 0px;
+    top: 0px;
+}
+#val::-webkit-outer-spin-button,
+#val::-webkit-inner-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}
+#val {
+    -moz-appearance: textfield;
+}
+#feed-container::-webkit-scrollbar {
+    display: none;
+}
+.FeedActivity {
+    width: auto;
+    border: solid black 1px;
+    background: #49454F;
+    font-family: Oxanium, sans-serif;
+    padding: 5px;
+    padding-left: 10px;
+}
+#display-name-box-div {
+    width: 1100px;
+    height: 180px;
+    background: white;
+    font-family: Oxanium, sans-serif;
+    display: grid;
+    margin: auto;
+    margin-top: 50px;
+    font-size: 64px;
+    grid-template-columns: 180px 740px 180px;
+    place-self: center;
+}
+#display-name-box {
+    border: none;
+    width: 740px;
+    height: 180px;
+    max-height: 180px;
+    text-align: center;
+    background: white;
+    font-family: Oxanium, sans-serif;
+    margin: auto;
+    font-size: 64px;
+    place-self: center;
+}
+#display-name-box:focus {
+    outline: none;
+}
+#profile-content-div {
+    border: none;
+    width: 1100px;
+    height: 450px;
+    margin: auto;
+    margin-top: 40px;
+    display: grid;
+    grid-template-columns: 500px 500px;
+    grid-column-gap: 100px;
+}
+
+#following-list{
+    width: 822px;
+    margin: auto;
+    font-family: Oxanium, sans-serif;
+    font-size: 32px;
+}
+
+#bio-container-div, #bio-box {
+    grid-column: 2;
+    width: 500px;
+    height: 450px;
+    text-align: left;
+    background: white;
+    font-family: Oxanium, sans-serif;
+    margin: auto;
+    font-size: 14px;
+    place-self: center;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    appearance: none;
+    box-shadow: none;
+    box-sizing:border-box;
+}
+#bio-box {
+    height: 400px;
+}
+#bio-box:focus {
+    outline: none;
+}
+
+#BioSaveButton {
+    width: 100px
+}
+
+#searchResultContainer {
+    width: 822px;
+    margin: auto;
+    font-family: Oxanium, sans-serif;
+    font-size: 32px;
+}
+.SearchResult {
+    width: 822px;
+    height: 77px;
+    background: white;
+    display: grid;
+    grid-template-columns: 80px 662px 80px;
+    margin: 10px auto 10px auto;
+}
+.searchResultDivParagraph {
+    font-family: Oxanium, sans-serif;
+    color: white;
+    font-size: 32px;
+    lineHeight: 40px;
+}
+.searchResultButton {
+    background: #993366;
+    border: 1px solid black;
+    border-radius: 25px;
+    width: 50px;
+    height: 50px;
+    margin: auto;
+    grid-column-start: 3;
+    filter: drop-shadow(0px 4px rgba(0,0,0,0.25));
+}
+.post {
+    background: #993366;
+    margin: auto;
+    font-family: Oxanium, sans-serif;
+    color: white;
+    z-index: 1;
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 595px;
+}
+.post-header-div {
+    z-index: 1;
+    margin: auto;
+    display: grid;
+    height: 150px;
+    grid-template-columns: 150px 295px 150px;
+}
+#textareapostbody {
+    z-index: 1;
+    margin: 15px;
+    width: 565px;
+    font-family: Oxanium, sans-serif;
+    color: white;
+    background: none;
+    border: none;
+    max-height: 500px;
+    overflow-wrap: break-word;
+    overflow-y: scroll;
+    -ms-overflow-style: none;  /* IE and Edge */
+    scrollbar-width: none;
+}
+#textareapostbody::-webkit-scrollbar {
+    display: none;
+}
+#ratingInput {
+    font-family: Oxanium, sans-serif;
+    text-align: center;
+    height: 70px;
+    width: 150px;
+    margin: auto;
+    margin-top: 60px;
+    border: none;
+    background: none;
+}
+#posttitle {
+    background: none;
+    color: white;
+    border: none;
+    resize: none;
+    margin-top: 20px;
+    font-size: 32px;
+    width: fit-content;
+    max-width: 295px;
+    margin-left: auto;
+    margin-right: auto;
+    text-align: center;
+    vertical-align: middle;
+    overflow-wrap: break-word;
+    overflow-y: scroll;
+    overflow-x: hidden;
+    -ms-overflow-style: none;  /* IE and Edge */
+    scrollbar-width: none;
+}
+.infoBox, .infoBoxLibrary-content {
+    background: white !important;
+    margin: auto !important;
+    padding: 20px !important;
+    font-family: Oxanium, sans-serif;
+    position: fixed !important;
+    border: 1px solid black !important;
+    width: fit-content !important;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    overflow-y: scroll;
+    overflow-x: hidden;
+    -ms-overflow-style: none;  /* IE and Edge */
+    scrollbar-width: none;
+    max-height: 500px;
+}
+.infoBoxSubList {
+    margin: auto;
+    margin-left: 20px;
+    font-size: 14px;
+}
+.infoBoxSubList > * {
+    margin: 2px;
+}
